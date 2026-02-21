@@ -1,5 +1,5 @@
 # learn-demo
 This is my first repository.
 <br>
-Author - Durjoy Roy
+Author - Durjoy (Apna college)
 
